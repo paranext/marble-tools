@@ -53,12 +53,14 @@
   "overrides": {
     "@typescript-eslint/typescript-estree@6": {
       "minimatch": "^9.0.7"
-    }
+    },
+    "tar": "^8.0.2",
+    "node-gyp": "^13.2.0"
   },
   "engines": {
-    "node": "^20.17.0 || >=22.9.0"
+    "node": "^22.22.2 || >=24.15.0"
   },
   "volta": {
-    "node": "22.22.1"
+    "node": "22.22.2"
   }
 }
